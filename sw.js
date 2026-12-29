@@ -1,9 +1,9 @@
 /* Yams Ultimate 27.0 — offline sûr, cache versionné. Aucune donnée de partie dans CacheStorage. */
-const CACHE='yams-shell-v270-signature-obsidienne-ultimate-5062fa9fc1c59bc6';
+const CACHE='yams-shell-v270-signature-obsidienne-ultimate-800e66515b046a78';
 // Dossier d'installation : « / » ou « /nom-du-depot/ » sur GitHub Pages.
 const BASE=new URL(self.registration?.scope||'/',self.location.origin).pathname;
 const at=path=>BASE+path.slice(1);
-const SHELL=['/','/index.html','/manifest.webmanifest','/icons/icon-192.png','/icons/icon-512.png','/aurora-dice.svg','/favicon.svg','/favicon.png',...['logo','yams','cup','medals','rangs','de-blue','de-red','de-green','de-yellow','de-purple','de-pink','de-cyan','de-orange'].map(name=>'/3d/'+name+'.webp'),'/nova-glass-dice-v1.webp','/aurore-resine.webp','/table-wide.webp','/table-tall.webp','/club-instruments.webp'];
+const SHELL=['/','/index.html','/manifest.webmanifest','/icons/icon-192.png','/icons/icon-512.png','/aurora-dice.svg','/favicon.svg','/favicon.png',...['logo','yams','cup','medals','rangs','de-blue','de-red','de-green','de-yellow','de-purple','de-pink','de-cyan','de-orange'].map(name=>'/3d/'+name+'.webp'),'/lancement/nom.webp','/nova-glass-dice-v1.webp','/aurore-resine.webp','/table-wide.webp','/table-tall.webp','/club-instruments.webp'];
 self.addEventListener('install',event=>{
  event.waitUntil((async()=>{
   try{
