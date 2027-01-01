@@ -1,5 +1,5 @@
 /* Yams Ultimate 27.0 — offline sûr, cache versionné. Aucune donnée de partie dans CacheStorage. */
-const CACHE='yams-shell-v270-signature-obsidienne-ultimate-800e66515b046a78';
+const CACHE='yams-shell-v270-signature-obsidienne-ultimate-5b0af35352097f53';
 // Dossier d'installation : « / » ou « /nom-du-depot/ » sur GitHub Pages.
 const BASE=new URL(self.registration?.scope||'/',self.location.origin).pathname;
 const at=path=>BASE+path.slice(1);
